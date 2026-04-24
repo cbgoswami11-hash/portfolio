@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cbg Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: #0f172a;
+            color: white;
+        }
+
+        header {
+            background: linear-gradient(90deg, #0ea5e9, #22c55e);
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 40px;
+        }
+
+        header p {
+            margin-top: 10px;
+            font-size: 18px;
+        }
+
+        section {
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        h2 {
+            margin-bottom: 20px;
+            color: #38bdf8;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .card {
+            background: #1e293b;
+            padding: 20px;
+            width: 250px;
+            border-radius: 12px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+            background: #334155;
+        }
+
+        button {
+            background: #22c55e;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background: #16a34a;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #020617;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Cbg 👋</h1>
+    <p>Future Web Developer</p>
+    <p>I build simple and clean websites</p>
+</header>
+
+<section>
+    <h2>About Me</h2>
+    <p>I am learning web development and Python step by step and aiming to start freelancing soon.</p>
+</section>
+
+<section>
+    <h2>My Skills</h2>
+    <div class="container">
+        <div class="card">HTML</div>
+        <div class="card">CSS</div>
+        <div class="card">JavaScript</div>
+        <div class="card">Python</div>
+    </div>
+</section>
+
+<section>
+    <h2>My Projects</h2>
+    <div class="container">
+        <div class="card">Portfolio Website</div>
+        <div class="card">Coming Soon...</div>
+    </div>
+</section>
+
+<section>
+    <h2>Contact Me</h2>
+    <button onclick="contactMe()">Contact</button>
+</section>
+
+<footer>
+    <p>© 2026 Cbg | All Rights Reserved</p>
+</footer>
+
+<script>
+    function contactMe() {
+        alert("This feature will be available soon. 🚀");
+    }
+</script>
+
+</body>
+</html>
